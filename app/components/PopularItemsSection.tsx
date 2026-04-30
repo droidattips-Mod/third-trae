@@ -1,10 +1,5 @@
 "use client";
 
-<<<<<<< HEAD
-import CatalogCard from "@/app/components/CatalogCard";
-import { REFERENCE_CATALOG } from "@/app/data/reference-catalog";
-import { useLanguage } from "@/app/providers/LanguageProvider";
-=======
 import {
   RENTAL_PRODUCTS,
   type ProductBadgeKey,
@@ -101,7 +96,6 @@ function ProductCard({ product }: { product: RentalProduct }) {
     </div>
   );
 }
->>>>>>> parent of f5216f5 (Match equipment/services sections to reference layout.)
 
 export default function PopularItemsSection() {
   const { t } = useLanguage();
@@ -119,23 +113,6 @@ export default function PopularItemsSection() {
           <p className="text-gray-500 text-base max-w-xl mx-auto">{t.equipment.subtitle}</p>
         </div>
 
-<<<<<<< HEAD
-        {section.equipmentCategories.map((category) => (
-          <div key={category.title} className="mb-8">
-            <h3 className="mb-3 text-sm sm:text-base font-bold text-slate-800">{category.title}</h3>
-            <div className="grid grid-cols-1 gap-3 min-[360px]:grid-cols-2 sm:gap-4 md:grid-cols-3 xl:grid-cols-4">
-              {category.cards.map((card) => (
-                <CatalogCard
-                  key={`${category.title}-${card.title}`}
-                  title={card.title}
-                  image={card.image}
-                  actionText={actionText}
-                />
-              ))}
-            </div>
-          </div>
-        ))}
-=======
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
           {RENTAL_PRODUCTS.map((product) => (
             <ProductCard key={product.id} product={product} />
@@ -156,7 +133,6 @@ export default function PopularItemsSection() {
             {t.equipment.requestQuote}
           </a>
         </div>
->>>>>>> parent of f5216f5 (Match equipment/services sections to reference layout.)
       </div>
     </section>
   );

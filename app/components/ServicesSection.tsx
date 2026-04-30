@@ -1,10 +1,5 @@
 "use client";
 
-<<<<<<< HEAD
-import CatalogCard from "@/app/components/CatalogCard";
-import { REFERENCE_CATALOG } from "@/app/data/reference-catalog";
-import { useLanguage } from "@/app/providers/LanguageProvider";
-=======
 import { useLanguage } from "@/app/providers/LanguageProvider";
 import {
   Clock,
@@ -25,7 +20,6 @@ const serviceColors = [
   "bg-red-100 text-red-700",
   "bg-teal-100 text-teal-700",
 ] as const;
->>>>>>> parent of f5216f5 (Match equipment/services sections to reference layout.)
 
 export default function ServicesSection() {
   const { t } = useLanguage();
@@ -41,17 +35,6 @@ export default function ServicesSection() {
           <p className="text-gray-500 text-base max-w-xl mx-auto">{t.services.subtitle}</p>
         </div>
 
-<<<<<<< HEAD
-        <div className="grid grid-cols-1 gap-3 min-[360px]:grid-cols-2 sm:gap-4 md:grid-cols-3 xl:grid-cols-4">
-          {section.serviceCards.map((service) => (
-            <CatalogCard
-              key={service.title}
-              title={service.title}
-              image={service.image}
-              actionText={actionText}
-            />
-          ))}
-=======
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {t.services.items.map((service, i) => {
             const Icon = serviceIcons[i] ?? Truck;
@@ -73,7 +56,6 @@ export default function ServicesSection() {
               </div>
             );
           })}
->>>>>>> parent of f5216f5 (Match equipment/services sections to reference layout.)
         </div>
       </div>
     </section>
